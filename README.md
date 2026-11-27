@@ -36,3 +36,40 @@ PADZERO is an independently implemented, multi-chain on-chain intelligence platf
 Read-only market intelligence, public-wallet analytics, watchlists, alerts, and clearly labeled paper/simulation tools. Real-money execution, custody, transaction signing, and user-facing token-launch functionality are out of scope for this baseline.
 
 All stack choices, API contracts, targets, and provider assumptions are proposals requiring validation before production use.
+
+## Website (first implementation)
+
+The initial PADZERO web application is built with React, TypeScript, and Vite.
+
+### Run locally
+
+Requirements: Node.js 20+ and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+### Production build
+
+```bash
+npm run typecheck
+npm run build
+npm run preview
+```
+
+### Current web modules
+
+- Overview dashboard
+- Asset discovery and token snapshot
+- Public wallet explorer interface (provider integration pending)
+- Browser-session watchlist
+- Alert preferences interface (delivery integration pending)
+- Research and methodology page
+- Responsive desktop, tablet, and mobile layouts
+
+### Important implementation status
+
+This is the first frontend foundation. Market values and chart shapes are illustrative demo data, not live quotes. Wallet lookup, alerts, provider ingestion, authentication, persistence, and backend APIs are not connected yet. Do not use demo values to make financial decisions.
+
+The web client intentionally does not request seed phrases, private keys, transaction signatures, or wallet permissions.
