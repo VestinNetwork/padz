@@ -1,10 +1,9 @@
 import { useMemo, useState } from 'react'
 import {
-  Activity, ArrowDownRight, ArrowUpRight, Bell, BookOpen, ChevronDown, ChevronLeft,
-  ChevronRight, CircleHelp, Clock3, Command, Compass, Copy, ExternalLink, Eye,
-  Filter, Flame, Globe2, LayoutDashboard, LineChart, Menu, MoreHorizontal,
-  Plus, Search, Settings2, ShieldAlert, SlidersHorizontal, Star, Wallet, X,
-  Zap, SearchCheck, ChartNoAxesCombined
+  ArrowDownRight, ArrowUpRight, Bell, BookOpen, ChartNoAxesCombined, ChevronDown,
+  ChevronRight, CircleHelp, Compass, ExternalLink, Filter, Globe2, LayoutDashboard,
+  Menu, MoreHorizontal, Plus, Search, Settings2, ShieldAlert, SlidersHorizontal,
+  Star, Wallet, X
 } from 'lucide-react'
 
 type Page = 'Overview' | 'Discover' | 'Wallet Explorer' | 'Watchlist' | 'Alerts' | 'Research'
